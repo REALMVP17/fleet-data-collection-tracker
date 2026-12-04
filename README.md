@@ -10,7 +10,7 @@
 collection targets against actual results, records audits and coaching notes, flags missed
 targets and timecard problems, and rolls it all up into a manager dashboard.
 
-**[▶ Live demo](https://YOUR-APP-NAME.streamlit.app)** · [Screenshots](#screenshots) · [Quick start](#quick-start)
+**[▶ Live demo](https://fleet-tracker-rod.streamlit.app/)** · [Screenshots](#screenshots) · [Quick start](#quick-start)
 
 > [!IMPORTANT]
 > **All data in this project is simulated.** Every operator name, employee code, vehicle,
@@ -269,7 +269,7 @@ at Southern New Hampshire University.
 ## Author
 
 **Roderick (Rod) Miller**
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/REALMVP17)
+[LinkedIn](https://www.linkedin.com/in/roderick-miller-882994254) · [GitHub](https://github.com/REALMVP17)
 
 ## License
 
